@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=3DDC84&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Manish+%F0%9F%91%8B;Senior+Android+Developer;Android+TV+%7C+Mobile" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=100&color=3DDC84&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Manish+%F0%9F%91%8B;Senior+Android+Developer;Android+TV+%7C+Mobile" alt="Typing intro" />
 
 <img src="https://img.shields.io/badge/Available%20for-New%20Opportunities-success?style=for-the-badge" alt="Available for new opportunities" />
 
